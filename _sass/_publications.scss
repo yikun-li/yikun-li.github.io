@@ -196,3 +196,29 @@
 .edu-main .edu-left {
   flex: 1 1 auto;
 }
+
+.news-list {
+  margin-bottom: 2em;
+}
+
+.news-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9em;
+  margin-bottom: 0.55em;
+  font-size: 0.95em;
+}
+
+.news-date {
+  flex-shrink: 0;
+  min-width: 3.2em;
+  color: mix(#fff, $text-color, 35%);
+  font-size: 0.9em;
+  font-variant-numeric: tabular-nums;
+}
+
+.news-text a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

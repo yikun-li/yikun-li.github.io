@@ -1,4 +1,11 @@
 all:
+  - id: 17
+    title: "VulAgentRL: Detecting Interprocedural Vulnerabilities via Agentic Reinforcement Learning over Code Property Graphs"
+    authors: "Yikun Li, Ting Zhang, Jiakun Liu, Jinfeng Jiang, Yuheng Yieh, Yixin Yang, Wen Bin Leow, Yide Yin, Yintong Huo, Eng Lieh Ouh, Lwin Khin Shar, David Lo"
+    venue: "AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>)"
+    year: 2027
+    pdf: https://arxiv.org/abs/2607.26656
+
   - id: 16
     title: "Out of Distribution, Out of Luck: How Well Can LLMs Trained on Vulnerability Datasets Detect Top 25 CWE Weaknesses?"
     authors: "Yikun Li, Ngoc Tan Bui, Ting Zhang, Chengran Yang, Xin Zhou, Martin Weyssow, Jinfeng Jiang, Junkai Chen, Huihui Huang, Huu Hung Nguyen, Chiok Yew Ho, Jie Tan, Ruiyin Li, Yide Yin, Han Wei Ang, Frank Liauw, Eng Lieh Ouh, Lwin Khin Shar, David Lo"

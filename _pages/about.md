@@ -10,6 +10,10 @@ I am a Research Scientist at [Singapore Management University](https://en.wikipe
 
 My research develops AI-driven approaches to software security, spanning LLM-based vulnerability detection and repair, secure code generation, and the evaluation of these tools on realistic data. My work has appeared in leading software engineering and AI venues, including ICSE, TSE, TOSEM, EMSE, and ACL, and my Ph.D. work on self-admitted technical debt is among the most cited in the area. My work has received a SAC Highlight Award (ACL 2026) and a Best Paper Award (SEAA 2020).
 
+<h2 class="edu-heading">News</h2>
+
+{% include news-list.html %}
+
 <h2 class="edu-heading">Education</h2>
 
 <div class="edu-list">
