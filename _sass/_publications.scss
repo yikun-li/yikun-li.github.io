@@ -9,26 +9,16 @@
 .pub-row {
   display: flex;
   align-items: flex-start;
-  margin-bottom: 1.4em;
-}
+  padding: 0.9em 0;
+  border-bottom: 1px solid mix(#fff, $border-color, 40%);
 
-.pub-badge-col {
-  flex-shrink: 0;
-  margin-right: 14px;
-}
+  &:first-child {
+    padding-top: 0.4em;
+  }
 
-.pub-badge {
-  display: inline-block;
-  min-width: 2.2em;
-  padding: 2px 7px;
-  border-radius: 5px;
-  background-color: #eef1f4;
-  color: #52606d;
-  font-family: $monospace;
-  font-size: 0.72em;
-  font-weight: bold;
-  text-align: center;
-  line-height: 1.8;
+  &:last-child {
+    border-bottom: none;
+  }
 }
 
 .pub-main {
@@ -65,6 +55,7 @@
 
 .pub-authors {
   margin-top: 2px;
+  padding-left: 1.2em;
   font-size: 0.8em;
   color: mix(#000, $text-color, 10%);
 
@@ -75,32 +66,19 @@
 
 .pub-venue {
   margin-top: 1px;
+  padding-left: 1.2em;
   font-size: 0.8em;
   color: mix(#fff, $text-color, 35%);
 }
 
-.pub-links {
-  margin-top: 5px;
+.pub-inline-link {
+  margin-left: 4px;
+  color: $link-color;
+  font-weight: 600;
+  text-decoration: none;
 
-  .pub-btn {
-    display: inline-block;
-    margin-right: 6px;
-    padding: 0 9px;
-    border: 1px solid $border-color;
-    border-radius: 4px;
-    color: mix(#fff, $text-color, 35%);
-    font-size: 0.7em;
-    font-weight: bold;
-    letter-spacing: 0.5px;
-    line-height: 1.9;
-    text-decoration: none;
-    text-transform: uppercase;
-
-    &:hover {
-      border-color: $link-color;
-      background-color: $link-color;
-      color: #fff;
-    }
+  &:hover {
+    text-decoration: underline;
   }
 }
 

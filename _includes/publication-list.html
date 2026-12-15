@@ -2,7 +2,6 @@
 <div class="pub-list">
   {% for pub in include.pubs %}
   <div class="pub-row">
-    <div class="pub-badge-col"><span class="pub-badge">{{ pub.id }}</span></div>
     <div class="pub-main">
       <div class="pub-title">
         {% if pub.pdf %}<a href="{{ pub.pdf }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
@@ -10,14 +9,9 @@
       </div>
       <div class="pub-authors">{{ pub.authors | replace: site.author.name, author_highlight }}</div>
       {% if pub.venue %}
-      <div class="pub-venue"><em>{{ pub.venue }}</em>{% if pub.venue_detail %}, {{ pub.venue_detail }}{% endif %}{% if pub.location %}, {{ pub.location }}{% endif %}, {{ pub.year }}</div>
+      <div class="pub-venue"><em>{{ pub.venue }}</em>{% if pub.venue_detail %}, {{ pub.venue_detail }}{% endif %}{% if pub.location %}, {{ pub.location }}{% endif %}, {{ pub.year }}{% if pub.pdf %} <a class="pub-inline-link" href="{{ pub.pdf }}" target="_blank" rel="noopener">[{% if pub.pdf contains "arxiv.org" %}arXiv{% else %}PDF{% endif %}]</a>{% endif %}</div>
       {% else %}
-      <div class="pub-venue">{{ pub.year }}</div>
-      {% endif %}
-      {% if pub.pdf %}
-      <div class="pub-links">
-        <a class="pub-btn" href="{{ pub.pdf }}" target="_blank" rel="noopener">{% if pub.pdf contains "arxiv.org" %}arXiv{% else %}PDF{% endif %}</a>
-      </div>
+      <div class="pub-venue">{{ pub.year }}{% if pub.pdf %} <a class="pub-inline-link" href="{{ pub.pdf }}" target="_blank" rel="noopener">[{% if pub.pdf contains "arxiv.org" %}arXiv{% else %}PDF{% endif %}]</a>{% endif %}</div>
       {% endif %}
     </div>
   </div>
